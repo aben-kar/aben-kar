@@ -1,25 +1,30 @@
-# Achraf Benkardoud
+Hey! 👋
 
-**Frontend Developer · 1337 School / 42 Network**  
-Marrakech, Morocco
+I'm **Achraf Benkardoud**.  
+A Frontend Developer and computer science student at **1337 School (42 Network)** who completed the Common Core.  
+Based in **Marrakech, Morocco**. Open to a **6-month internship** (Morocco or Remote).
 
-## About Me
+### Projects
 
-I am a Frontend Developer who completed the Common Core at **1337 School (42 Network)**. I enjoy building modern and responsive web applications while keeping a strong foundation in software engineering and problem-solving.
+**Web & Frontend**
+- **KhedimaLink** - Recruitment platform built with React & TypeScript.
 
-**Open to a 6-month internship** — Frontend Developer or Junior Software Developer (Morocco or Remote).
+**Systems & Infrastructure**
+- **Webserv** - HTTP server built in C++98.
+- **Inception** - Containerized web infrastructure with Docker, NGINX, WordPress & MariaDB.
 
-## Technical Skills
+### Stack
 
-- **Frontend:** React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS
-- **Systems & Tools:** C, C++, Docker, Git, Linux
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS |
+| **Systems** | C, C++ |
+| **Tools** | Docker, Git, Linux |
 
-## Featured Projects
+### Now
 
-- **KhedimaLink** — Recruitment platform built with React & TypeScript
-- **Webserv** — HTTP server built in C++98
-- **Inception** — Containerized web infrastructure with Docker, NGINX, WordPress & MariaDB
-
-## Connect
-
-- **LinkedIn:** [linkedin.com/in/achraf-benkardoud-0ba293238](https://www.linkedin.com/in/achraf-benkardoud-0ba293238/)
+| Category | Details |
+| :--- | :--- |
+| **Status** | Completed 42 Common Core at 1337 School |
+| **Goal** | 6-month Frontend or Junior Software Developer internship |
+| **Connect** | [LinkedIn](https://www.linkedin.com/in/achraf-benkardoud-0ba293238/) |
